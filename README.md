@@ -48,7 +48,9 @@ Runs `main.py` once and exits with status `0`.
 ## Daily Job Logs
 
 * **Schedule:** Runs daily via GitHub Actions / cloud cron (`.github/workflows/daily-sync.yml` or container cron).
-* **Logs / Last Run Artifact:** `[]` / ``
+* **Logs / Last Run Artifact:** `[https://github.com/TanMinhh/kb-sync-bot/actions/runs/50040285260/job/154260419926]`
+
+![Sanity check answer with citations](https://ibb.co/8p1mbdM)
 
 ## Sanity Check Screenshot
 
